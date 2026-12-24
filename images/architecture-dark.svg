@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-label="Scheduled ingestion fills PostgreSQL. Features use only what was known before kickoff. Live and shadow models write forecasts to an archive that is scored after the match, and a promotion gate decides whether a shadow model replaces the live one." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Scheduled ingestion fills PostgreSQL. Features use only what was known before kickoff. Live and shadow models write forecasts to an archive that is scored after the match, and a promotion gate decides whether a shadow model replaces the live one.</title><defs>
+<marker id="mNone" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#7d8590"/></marker>
+<marker id="mdata" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#4493f8"/></marker>
+<marker id="mai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#ab7df8"/></marker>
+<marker id="mok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#3fb950"/></marker>
+<marker id="mhuman" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#d29922"/></marker>
+<marker id="mplain" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#9198a1"/></marker>
+<marker id="mext" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#9198a1"/></marker>
+</defs>
+<path d="M160 158L198 158" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M348 158L390 158" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M530 158L572 158" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M738 158L754 158Q764 158 764 148L764 92.5Q764 82.5 774 82.5L790 82.5" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M738 158L754 158Q764 158 764 168L764 214.5Q764 224.5 774 224.5L790 224.5" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M867 253L867 310.5Q867 320.5 857 320.5L738 320.5" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M944 82.5L944 82.5Q954 82.5 954 92.5L954 310.5Q954 320.5 944 320.5L738 320.5" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M572 320.5L528 320.5" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M352 320.5L308 320.5" fill="none" stroke="#7d8590" stroke-width="1.7" marker-end="url(#mNone)"/>
+<path d="M120 320.5L22 320.5Q12 320.5 12 310.5L12 34Q12 24 22 24L857 24Q867 24 867 34L867 54" fill="none" stroke="#3fb950" stroke-width="1.7" marker-end="url(#mok)"/>
+<rect x="36" y="120" width="124" height="76" rx="9" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="98" y="144.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Match data</text>
+<text x="98" y="163.5" font-size="12.5" text-anchor="middle" fill="#9198a1">results</text>
+<text x="98" y="182.5" font-size="12.5" text-anchor="middle" fill="#9198a1">and fixtures</text>
+<rect x="198" y="120" width="150" height="76" rx="9" fill="#161b22" stroke="#4493f8" stroke-width="1.5"/>
+<text x="273" y="144.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Ingestion</text>
+<text x="273" y="163.5" font-size="12.5" text-anchor="middle" fill="#9198a1">scheduled</text>
+<text x="273" y="182.5" font-size="12.5" text-anchor="middle" fill="#9198a1">call budget</text>
+<rect x="390" y="120" width="140" height="76" rx="9" fill="#161b22" stroke="#4493f8" stroke-width="1.5"/>
+<text x="460" y="144.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">PostgreSQL</text>
+<text x="460" y="163.5" font-size="12.5" text-anchor="middle" fill="#9198a1">54,058 results</text>
+<text x="460" y="182.5" font-size="12.5" text-anchor="middle" fill="#9198a1">since 2000</text>
+<rect x="572" y="120" width="166" height="76" rx="9" fill="#161b22" stroke="#4493f8" stroke-width="1.5"/>
+<text x="655" y="144.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Features</text>
+<text x="655" y="163.5" font-size="12.5" text-anchor="middle" fill="#9198a1">only what was known</text>
+<text x="655" y="182.5" font-size="12.5" text-anchor="middle" fill="#9198a1">before kickoff</text>
+<rect x="790" y="54" width="154" height="57" rx="9" fill="#161b22" stroke="#ab7df8" stroke-width="1.5"/>
+<text x="867" y="78.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Live model</text>
+<text x="867" y="97.5" font-size="12.5" text-anchor="middle" fill="#9198a1">forecasts shown</text>
+<rect x="790" y="196" width="154" height="57" rx="9" fill="#161b22" stroke="#ab7df8" stroke-width="1.5"/>
+<text x="867" y="220.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Shadow model</text>
+<text x="867" y="239.5" font-size="12.5" text-anchor="middle" fill="#9198a1">runs beside it</text>
+<rect x="572" y="292" width="166" height="57" rx="9" fill="#161b22" stroke="#4493f8" stroke-width="1.5"/>
+<text x="655" y="316.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Forecast archive</text>
+<text x="655" y="335.5" font-size="12.5" text-anchor="middle" fill="#9198a1">saved before kickoff</text>
+<rect x="352" y="292" width="176" height="57" rx="9" fill="#161b22" stroke="#4493f8" stroke-width="1.5"/>
+<text x="440" y="316.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Scoring</text>
+<text x="440" y="335.5" font-size="12.5" text-anchor="middle" fill="#9198a1">log loss, calibration</text>
+<rect x="120" y="292" width="188" height="57" rx="9" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+<text x="214" y="316.5" font-size="15.5" font-weight="600" text-anchor="middle" fill="#f0f6fc">Promotion gate</text>
+<text x="214" y="335.5" font-size="12.5" text-anchor="middle" fill="#9198a1">rules fixed in advance</text>
+<text x="450" y="16" font-size="12.5" font-weight="600" text-anchor="middle" fill="#3fb950">replace the live model only if it passes</text>
+</svg>
