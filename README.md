@@ -46,6 +46,45 @@ Each new model beats the live one. None beats the closing market, and the platfo
 - **One look at the final test.** The last test period is used once, after every choice is frozen.
 - **Reproducible.** A stored baseline reproduces these figures to within 0.0005. More than 1,200 test functions run alongside it.
 
+## Results by league
+
+Match result, same 6,875 matches. Lower is better:
+
+| League | Matches | Live model | Strength from past prices | Closing market |
+|---|:---:|:---:|:---:|:---:|
+| England | 1,140 | 0.9913 | 0.9718 | **0.9662** |
+| Spain | 1,140 | 0.9707 | 0.9620 | **0.9548** |
+| Italy | 1,140 | 0.9859 | 0.9706 | **0.9679** |
+| France | 918 | 0.9984 | 0.9877 | **0.9825** |
+| Germany | 918 | 0.9945 | 0.9745 | **0.9620** |
+| Netherlands | 918 | 0.9618 | 0.9450 | **0.9447** |
+| Greece | 701 | 0.9507 | **0.9442** | 0.9454 |
+
+Greece is the one league where a model edges ahead of the market. The gap is 0.0012, and differences under about 0.003 in one league are usually luck, so I do not count it as a win.
+
+## Ideas that did not work
+
+Failed experiments are kept and reported like the others. Both of these sounded convincing and were tested on 22,943 matches:
+
+| Idea | Log loss against the market price alone | Decision |
+|---|:---:|---|
+| Rest days and fixture congestion | 0.0018 worse | Not used |
+| Recent shots and match statistics | 0.0016 worse | Not used |
+
+Neither added anything that the market price did not already contain.
+
+## It runs by itself
+
+A scheduler collects results, prices and line-ups during the day, saves new forecasts before the matches, scores old ones twice a week and backs up the database every night. If the laptop was closed, each missed job runs once, in the right order, when it opens again.
+
+The dashboard shows how old every price is, which jobs were missed, and a warning when a model drifts. One current warning: the live model expects about 0.26 goals per match too few. It is on every page until it is fixed.
+
+## Known limits
+
+- No model knows today's line-ups or injuries.
+- The new models did better on past seasons. New matches decide whether they replace the live one.
+- Models for corners, cards, fouls and first halves are on trial only.
+
 ## About
 
 Solo project. I set the goals, evidence rules and priorities; most of the code was written with AI coding agents under my direction. Source code is private; I am happy to walk through it in an interview.
